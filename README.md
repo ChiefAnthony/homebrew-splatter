@@ -3,12 +3,7 @@
 Install [Splatter](https://github.com/ChiefAnthony/splatter) on macOS (Apple Silicon):
 
 ```sh
-brew install --cask --no-quarantine ChiefAnthony/splatter/splatter
+brew install --cask ChiefAnthony/splatter/splatter
 ```
 
-Or tap first:
-
-```sh
-brew tap ChiefAnthony/splatter
-brew install --cask --no-quarantine splatter
-```
+Homebrew asks you to confirm trusting the cask the first time. This also taps `ChiefAnthony/splatter`.

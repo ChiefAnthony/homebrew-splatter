@@ -5,5 +5,3 @@ Install [Splatter](https://github.com/ChiefAnthony/splatter) on macOS (Apple Sil
 ```sh
 brew install --cask ChiefAnthony/splatter/splatter
 ```
-
-Homebrew asks you to confirm trusting the cask the first time. This also taps `ChiefAnthony/splatter`.
